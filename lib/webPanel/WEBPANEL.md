@@ -36,7 +36,7 @@ Panel akan menyala otomatis lagi setelah bot restart (URL tetap).
 ```js
 global.webPort = 3100                          // port panel (default 3100)
 global.webMaxUploadMB = 100                    // batas upload per file
-global.webUpdateRepo = 'VinzSocket/Harps-MD'   // repo sumber update
+global.webUpdateRepo = 'vinzsockets/Harps-MD'   // repo sumber update
 global.webUpdateBranch = 'main'
 ```
 
