@@ -1,0 +1,20 @@
+const manager = require('../lib/Harps-Manager_Enggine').getManager()
+const engine = require('../lib/Harps-Error_Enggine').getErrorEngine()
+let handler = async (m, { conn, usedPrefix, text }) => {
+    conn.absen = conn.absen ? conn.absen : {}
+    let id = m.chat
+    if (id in conn.absen) {
+        throw `_*Masih ada absen di chat ini!*_\n\n*${usedPrefix}hapusabsen* - untuk menghapus absen`
+    }
+    conn.absen[id] = [
+        m.reply(`Berhasil memulai absen!\n\n*${usedPrefix}absen* - untuk absen\n*${usedPrefix}cekabsen* - untuk mengecek absen\n*${usedPrefix}hapusabsen* - untuk menghapus data absen`),
+        [],
+        text
+    ]
+}
+handler.help = ['mulaiabsen [teks]']
+handler.tags = ['group']
+handler.command = /^(start|mulai)absen$/i
+handler.group = true
+handler.admin = true
+module.exports = handler;
