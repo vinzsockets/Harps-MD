@@ -143,6 +143,7 @@ let handler = async (m, { conn, args, text, usedPrefix, command }) => {
 // Setelah bot (re)start, nyalakan lagi otomatis kalau terakhir pakai domain sendiri (URL-nya tetap).
 handler.prepare = async (conn) => {
     try {
+        if (web.attachConn) web.attachConn(conn)
         const was = web.wasEnabled()
         if (!was.enabled || was.mode !== 'domain' || !web.hasDomainConfig() || web.isRunning() || web.isStarting()) return
         web.start('domain', msg => console.log('[WebPanel]', msg)).then(url => {
