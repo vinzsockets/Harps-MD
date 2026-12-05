@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vinzsockets/Assets/refs/heads/main/Proyek%20Baru%20268%20%5BB4AFE48%5D.png?token=GHSAT0AAAAAAETEP6DGJJHSKPRRREKKX2HQ2YTULHA" alt="HARPS-MD Banner" width="100%" />
+<img src="https://files.catbox.moe/q05jco.png" alt="HARPS-MD Banner" width="100%" />
 
 <br />
 
 # 𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓗𝓐𝓡𝓟𝓢-𝓜𝓓
 ### *Next-Generation Multi-Device WhatsApp Bot Engine*
 
-![NodeJS](https://img.shields.io/badge/Node.js-18.x%2B-green?style=for-the-badge&logo=node.js)
+![NodeJS](https://img.shields.io/badge/Node.js-20%2B-green?style=for-the-badge&logo=node.js)
 ![Baileys](https://img.shields.io/badge/Baileys-Multi--Device%20Latest%20(v6.7%2B%20/%20v7)-blue?style=for-the-badge&logo=whatsapp)
 ![Database](https://img.shields.io/badge/Database-SQLite%20%7C%20MongoDB%20%7C%20LowDB-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active%20&%20Stable-brightgreen?style=for-the-badge)
