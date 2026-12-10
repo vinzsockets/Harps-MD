@@ -45,7 +45,7 @@
         "@ffmpeg-installer/ffmpeg": "^1.1.0",
         "@google/generative-ai": "^0.2.0",
         "@roamhq/wrtc": "^0.10.0",
-        "@vinzsocket/baileys": "3.3.13",
+        "@vinzsocket/baileys": "github:vinzsockets/baileys",
         "@vitalets/google-translate-api": "^9.0.0",
         "async": "^3.2.4",
         "awesome-phonenumber": "^2.64.0",
