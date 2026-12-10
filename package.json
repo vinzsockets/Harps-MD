@@ -1,6 +1,6 @@
 {
     "name": "harpsmd",
-    "version": "1.9.5",
+    "version": "1.9.4",
     "description": "Lightweight WhatsApp Bot",
     "depecrated": false,
     "main": "Settings.js",
@@ -19,14 +19,13 @@
         "whatsapp-bot",
         "whatsapp",
         "js-whatsapp",
-        "whatsapp",
         "Games-wabot",
         "wabot-aq",
         "vinzsocket",
         "botcahx",
         "lolhumanApi",
         "NeoxrKey",
-        "baileys"
+        "@vinzsockets/baileys"
     ],
     "homepage": "https://github.com/VinzSocket/Harps-MD",
     "author": {
